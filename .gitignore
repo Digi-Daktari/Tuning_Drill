@@ -1,0 +1,6 @@
+.env
+tuning_drill_env/
+__pycache__/
+*.pyc
+.pytest_cache/
+artifacts/

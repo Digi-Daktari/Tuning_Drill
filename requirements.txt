@@ -1,0 +1,15 @@
+pandas
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+python-dotenv
+pytest
+numpy
+colorlog
+matplotlib
+seaborn
+scipy
+jupyterlab
+torch
+scikit-learn
